@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import ttk
 
-# Pastel yellow background color
+# Pastel yellow background color test
 PASTEL_YELLOW = "#fff9db"
 GREEN = "#009944"
 BLACK = "#000000"
